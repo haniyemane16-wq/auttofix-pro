@@ -201,6 +201,9 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 .why-item dd { color: rgba(255,255,255,0.78); max-width: 560px; }
 
 /* ===== WERKWIJZE ===== */
+.foto-rij { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 56px; }
+.foto-rij img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; }
+.why-us__foto { width: 100%; max-width: 420px; aspect-ratio: 4 / 3; object-fit: cover; display: block; margin-top: 40px; }
 .process__steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; counter-reset: none; }
 .process-step { border-top: 3px solid var(--clr-dark); padding-top: 16px; }
 .process-step__num { display: block; font-family: var(--font-display); font-size: 1.1rem; font-weight: 700; color: var(--clr-link); margin-bottom: 4px; }
@@ -441,4 +444,9 @@ input[type="date"] { color-scheme: dark; }
   .review--main { padding-left: 18px; }
   input, select, textarea { font-size: 1rem; }
   .footer__legal { line-height: 1.8; }
+}
+
+@media (max-width: 640px) {
+  .foto-rij { grid-template-columns: 1fr; gap: 12px; margin-top: 36px; }
+  .foto-rij img { aspect-ratio: 16 / 10; }
 }
